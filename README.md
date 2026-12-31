@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This fork is archived and no longer updated.** It only existed to fix ElegantFin's home page slideshow with Media Bar 3.x. Existing CSS links to it will keep working.
+>
+> Please switch to [ElegantFin](https://github.com/lscambo13/ElegantFin) plus [elegantfin-jf12](https://github.com/mihaif7/elegantfin-jf12), which covers Media Bar 3.x and Jellyfin 12's Modern layout. [Install steps](https://github.com/mihaif7/elegantfin-jf12#install)
+
 <!-- Banner Image -->
 <img src="Theme/assets/img/banner.png?raw=true" alt="ElegantFin Theme for Jellyfin - Banner">
 
